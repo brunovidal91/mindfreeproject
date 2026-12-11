@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "MindFree",
   "resources": {
-    "hash": "sha256-rIiAPZtl+qy53deXTTqZ/WYjndVU/poEn7wt2Zb0AyM=",
+    "hash": "sha256-LR0zQqoYMtlfvO/rLCuQUpXVr6hwjfJKF3tDIPeuUfY=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -59,7 +59,7 @@
       "System.Text.RegularExpressions.wasm": "sha256-Sm82VKWeExtnK576hym6MENZCUCYHn7qm0miPvWxTPc=",
       "System.wasm": "sha256-zQIVx+IB4lJiYwzlf4XS749XdBt2c7bVDNWS7DOvy04=",
       "System.Private.CoreLib.wasm": "sha256-Eg6cfYg/CXf6Gdyl1nHoF+tMrjnutzKhy8LuSqZdpt8=",
-      "MindFree.wasm": "sha256-1O78GRIVN3r75ENcgEomRBdxjNJ9NiYbk6MLRtWMWYc="
+      "MindFree.wasm": "sha256-NxybJlOZ6JKQmbbUPf75VJbRR9QMwtodpOoiAPk/iuA="
     }
   },
   "cacheBootResources": true,
